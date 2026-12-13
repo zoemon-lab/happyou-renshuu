@@ -1,0 +1,27 @@
+{
+  "name": "ハッピョウレンシュウ｜発表の時間・話す速さの練習",
+  "short_name": "ハッピョウレンシュウ",
+  "description": "原稿：段落（空行で区切る）ごとに文字数とかかりそうな時間（1分300字のふつうの速さで計算、速さは変えられる）、全体の時間と制限時間（例：3分）との差。長すぎる段落を知らせます。練習：タイマー＋原稿の表示（大きな文字・今の段落を強調）。段落",
+  "id": "/happyou-renshuu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
